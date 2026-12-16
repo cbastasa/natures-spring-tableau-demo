@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature's Spring × Tableau · From signal to action in one morning</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="css/app.css?v=8" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-brand" data-go="intro">
+      <img src="assets/img/ns-logo.png" alt="Nature's Spring" class="nav-ns" />
+      <span class="nav-x">×</span>
+      <img src="assets/logos/tableau.png" alt="" class="nav-tab" /><b class="nav-tab-txt">Tableau</b>
+      <span class="nav-sep"></span>
+      <span class="nav-title">A morning with Tableau, the agentic analytics platform</span>
+    </div>
+    <div class="nav-links">
+      <button data-go="intro" class="active">Intro</button>
+      <button data-go="team">Meet Marco</button>
+      <button data-go="demo">Demo</button>
+      <button data-go="outcome">Outcome</button>
+      <button data-go="more">More use cases</button>
+      <button class="nav-notes" id="notesToggle" title="Presenter notes (N)">Talk track</button>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <section id="sec-intro" class="section active">
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow light">Nature's Spring · Proposed Tableau experience</p>
+        <h1>From <span class="grad">signal</span> to <span class="grad">action</span><br/>in one morning.</h1>
+        <p class="hero-sub">Tableau brings trusted answers to every Nature's Spring team, wherever they work. Pulse spots the change, Tableau Agent explains it, Tableau Next and Concierge go deeper, and Slack is where the team acts. Every answer comes from one governed semantic layer.</p>
+        <div class="hero-cta">
+          <button class="btn primary" data-go="team">Meet the team ›</button>
+          <button class="btn ghost" data-go="demo">Jump to the demo</button>
+        </div>
+      </div>
+      <div class="hero-stack">
+        <div class="float-card fc1"><div class="fc-h"><img src="assets/logos/tableau.png" alt=""/> Tableau Pulse</div><div class="fc-k">Fill Rate · All depots · Oct</div><div class="fc-v">91.9% <em class="down">▼ 1.3 pts</em></div><div id="heroSpark"></div><div class="fc-tag">Unusual change detected</div></div>
+        <div class="float-card fc2"><div class="fc-h"><img src="assets/img/slack-mark.png" alt=""/> #visayas-sales</div><p><b>Tableau Agent</b> The biggest driver is Cebu Plant: output is at 89.9% of plan, with 1,208 hours of unplanned downtime.</p></div>
+        <div class="float-card fc3"><div class="fc-h">Tableau Semantics</div><div class="chips"><span class="chip ok">✓ Certified</span><span class="chip">Fill Rate</span><span class="chip">Sell-through %</span></div></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="eyebrow center">The platform</p>
+      <h2 class="center">One system of insight, connected to the systems you already run</h2>
+      <div class="arch" id="arch"></div>
+      <p class="fine center">The data is mock data for demo purposes, from the "Nature's Spring – Governed Sales & Supply" certified data source. Systems shown are illustrative until confirmed with Nature's Spring IT.</p>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="sec-team" class="section">
+    <div class="wrap">
+      <p class="eyebrow">The cast</p>
+      <h2>One morning. Three people. One shared version of the truth.</h2>
+      <div class="cast" id="cast"></div>
+      <p class="eyebrow" style="margin-top:56px">The journey · Monday, 3 November 2025</p>
+      <div class="timeline" id="timeline"></div>
+      <div class="center" style="margin-top:36px"><button class="btn primary" data-go="demo">Start the demo ›</button></div>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section id="sec-demo" class="section">
+    <div class="demo">
+      <aside class="stepper" id="stepper"></aside>
+      <div class="stage-wrap">
+        <div class="stage-head">
+          <div><span class="stage-time" id="stageTime"></span><h3 id="stageTitle"></h3><p id="stageSub"></p></div>
+          <div class="stage-prod" id="stageProd"></div>
+        </div>
+        <div class="stage" id="stage"></div>
+        <div class="stage-foot">
+          <button class="btn ghost sm" id="prevBtn">‹ Back</button>
+          <span class="hint">Use ← → to move between scenes · press N for the talk track</span>
+          <button class="btn primary sm" id="nextBtn">Next ›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTCOME -->
+  <section id="sec-outcome" class="section">
+    <div class="hero slim">
+      <div class="hero-inner">
+        <p class="eyebrow light">Six weeks later · Year-end close</p>
+        <h1>Fill rate is back above target.</h1>
+        <p class="hero-sub">The actions Marco started in Slack on 3 November brought the national fill rate back to 96.8% in November. FY 2025 closed at ₱4,673.9M.</p>
+      </div>
+    </div>
+    <div class="wrap pull">
+      <div class="kpis" id="outcomeKpis"></div>
+      <div class="grid2" style="margin-top:28px">
+        <div class="card"><h4>Fill rate by month vs 95% target</h4><p class="muted">Dip in Aug–Oct, recovery after 3 Nov</p><div id="outcomeFill"></div></div>
+        <div class="card"><h4>Month-over-month revenue (₱M)</h4><p class="muted">November +15.9%, December +7.2%</p><div id="outcomeRev"></div></div>
+      </div>
+      <p class="eyebrow" style="margin-top:56px">What made the difference</p>
+      <div class="pillars" id="pillars"></div>
+    </div>
+  </section>
+
+  <!-- MORE -->
+  <section id="sec-more" class="section">
+    <div class="wrap">
+      <p class="eyebrow">More use cases for Nature's Spring</p>
+      <h2>The same platform, more moments that matter</h2>
+      <div class="usecases" id="usecases"></div>
+    </div>
+  </section>
+
+  <aside class="notes" id="notes"><div class="notes-h"><b>Talk track</b><button id="notesClose">×</button></div><div id="notesBody"></div></aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js?v=8"></script>
+  <script src="js/charts.js?v=8"></script>
+  <script src="js/app.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "natures-spring-tableau-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nature's Spring x Tableau - interactive day-in-the-life demo (Pulse, Agent, Next, Concierge, Semantics, Slack)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": "20.x" },
+  "dependencies": { "express": "^4.19.2" }
+}
